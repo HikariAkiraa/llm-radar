@@ -1,0 +1,26 @@
+# Claude/Cowork files
+CLAUDE.md
+AGENTS.md
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Build output
+.next/
+dist/
+build/
+
+# Environment variables (JANGAN pernah di-commit)
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
