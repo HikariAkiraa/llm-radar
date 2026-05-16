@@ -8,7 +8,7 @@ export const dummyArticles: Article[] = [
     url: "https://huggingface.co/meta-llama",
     source: "huggingface",
     tags: ["llm", "open-source", "meta"],
-    published_at: "2025-05-14T10:00:00Z",
+    published_at: "2026-05-16T10:00:00Z",
   },
   {
     id: "a2",
@@ -17,7 +17,7 @@ export const dummyArticles: Article[] = [
     url: "https://arxiv.org/abs/example",
     source: "arxiv",
     tags: ["transformer", "attention", "research"],
-    published_at: "2025-05-13T08:30:00Z",
+    published_at: "2026-05-15T08:30:00Z",
   },
   {
     id: "a3",
@@ -26,7 +26,7 @@ export const dummyArticles: Article[] = [
     url: "https://paperswithcode.com/example",
     source: "paperswithcode",
     tags: ["vision", "benchmark", "sota"],
-    published_at: "2025-05-12T14:00:00Z",
+    published_at: "2026-05-14T14:00:00Z",
   },
   {
     id: "a4",
@@ -35,7 +35,7 @@ export const dummyArticles: Article[] = [
     url: "https://huggingface.co/mistralai",
     source: "huggingface",
     tags: ["mistral", "function-calling", "llm"],
-    published_at: "2025-05-11T09:00:00Z",
+    published_at: "2026-05-13T09:00:00Z",
   },
   {
     id: "a5",
@@ -44,7 +44,7 @@ export const dummyArticles: Article[] = [
     url: "https://arxiv.org/abs/example2",
     source: "arxiv",
     tags: ["safety", "rlhf", "anthropic"],
-    published_at: "2025-05-10T11:00:00Z",
+    published_at: "2026-05-11T11:00:00Z",
   },
 ];
 
@@ -57,7 +57,7 @@ export const dummyModels: Model[] = [
     likes: 12400,
     downloads: 890000,
     tags: ["llm", "instruct", "meta"],
-    published_at: "2025-05-14T08:00:00Z",
+    published_at: "2026-05-16T08:00:00Z",
   },
   {
     id: "m2",
@@ -67,7 +67,7 @@ export const dummyModels: Model[] = [
     likes: 8700,
     downloads: 540000,
     tags: ["llm", "function-calling", "mistral"],
-    published_at: "2025-05-11T07:00:00Z",
+    published_at: "2026-05-14T07:00:00Z",
   },
   {
     id: "m3",
@@ -77,7 +77,7 @@ export const dummyModels: Model[] = [
     likes: 6200,
     downloads: 320000,
     tags: ["small-model", "edge", "microsoft"],
-    published_at: "2025-05-09T12:00:00Z",
+    published_at: "2026-05-12T12:00:00Z",
   },
 ];
 

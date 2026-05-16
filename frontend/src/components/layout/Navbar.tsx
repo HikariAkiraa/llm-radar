@@ -14,9 +14,9 @@ export default function Navbar() {
   const pathname = usePathname();
 
   return (
-    <nav className="border-b border-zinc-200 bg-white px-6 py-4">
+    <nav className="px-6 py-4" style={{ background: "#070C18", borderBottom: "1px solid #1E2A3A" }}>
       <div className="mx-auto flex max-w-6xl items-center relative">
-        <Link href="/feed" className="text-lg font-bold text-zinc-900">
+        <Link href="/feed" className="text-lg font-bold" style={{ color: "#00CFFF" }}>
           LLM Radar
         </Link>
 
@@ -25,11 +25,10 @@ export default function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className={`text-sm font-medium transition-colors ${
-                pathname === link.href
-                  ? "text-zinc-900"
-                  : "text-zinc-500 hover:text-zinc-900"
-              }`}
+              style={{ 
+                color: pathname === link.href 
+                ? "#E2E8F0" 
+                : "#475569" }}
             >
               {link.label}
             </Link>
