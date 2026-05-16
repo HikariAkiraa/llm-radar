@@ -18,6 +18,8 @@ export type Model = {
   likes: number;
   downloads: number;
   tags: string[];
+  tasks: string[];
+  parameters: string;
   published_at: string;
 };
 

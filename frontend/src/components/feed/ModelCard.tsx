@@ -83,16 +83,33 @@ export default function ModelCard({ model }: Props) {
         </span>
       </div>
 
-      <div className="flex flex-wrap gap-1.5">
-        {model.tags.map((tag) => (
+      <div className="flex flex-wrap gap-1.5 mb-3">
+        {model.tasks.slice(0, 3).map((task) => (
           <span
-            key={tag}
+            key={task}
             className="text-xs px-2 py-0.5 rounded-full"
-            style={{ background: "#0A1F2E", color: "#00CFFF" }}
+            style={{ background: "#0A1F2E", color: "#00CFFF", border: "1px solid #1E3A5F" }}
           >
-            #{tag}
+            {task}
           </span>
         ))}
+        {model.tasks.length > 3 && (
+          <span
+            className="text-xs px-2 py-0.5 rounded-full"
+            style={{ background: "#1A2540", color: "#64748B" }}
+          >
+            +{model.tasks.length - 3}
+          </span>
+        )}
+      </div>
+
+      <div>
+        <span
+          className="text-xs font-medium px-2 py-0.5 rounded-full"
+          style={{ background: "#001A2E", color: "#00CFFF", border: "1px solid #00CFFF33" }}
+        >
+          {model.parameters} params
+        </span>
       </div>
     </a>
   );
